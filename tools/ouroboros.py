@@ -77,7 +77,7 @@ def diffuse(t, u):
 def shade(t, u):
     d, base = diffuse(t, u)
     spec = (d ** 16) * 0.95
-    ao = 0.40 + 0.60 * base
+    ao = 0.55 + 0.45 * base
     mix = ss(0.02, 0.46, t)          # tail side teal -> head side violet
     r = (8 + d * (58 + 58 * mix)) * ao + 205 * spec
     g = (7 + d * (112 - 40 * mix)) * ao + 198 * spec
@@ -173,6 +173,14 @@ def head_svg():
              % (f(X(0.28)), f(-0.185 * S), f(X(0.34)), f(-0.225 * S), f(X(0.46)), f(-0.215 * S), f(X(0.54)), f(-0.175 * S)))
     g.append('<path d="M%s,%s C%s,%s %s,%s %s,%s" fill="none" stroke="#E6DAFF" stroke-opacity="0.55" stroke-width="1.2"/>'
              % (f(X(-0.13)), f(-0.13 * S), f(X(0.06)), f(-0.215 * S), f(X(0.28)), f(-0.235 * S), f(X(0.46)), f(-0.215 * S)))
+    g.append('<ellipse cx="%s" cy="%s" rx="%s" ry="%s" fill="#07040D" opacity="0.85"/>'
+             % (f(X(0.855)), f(-0.018 * S), f(S * 0.014), f(S * 0.010)))
+    g.append('<path d="M%s,%s C%s,%s %s,%s %s,%s" fill="none" stroke="#0A0518" stroke-opacity="0.5" stroke-width="0.9"/>'
+             % (f(X(0.92)), f(0.055 * S), f(X(0.80)), f(0.10 * S), f(X(0.62)), f(0.13 * S), f(X(0.40)), f(0.15 * S)))
+    for (hx, hy, sc) in [(0.14, -0.14, 0.05), (0.26, -0.155, 0.045), (0.38, -0.145, 0.042), (0.20, -0.07, 0.042)]:
+        g.append('<path d="M%s,%s C%s,%s %s,%s %s,%s" fill="none" stroke="#EDE4FF" stroke-opacity="0.13" stroke-width="0.8"/>'
+                 % (f(X(hx) - S * sc), f(hy * S - S * sc * 0.4), f(X(hx)), f(hy * S + S * sc * 0.6),
+                    f(X(hx) + S * sc), f(hy * S - S * sc * 0.4), f(X(hx) + S * sc * 1.5), f(hy * S - S * sc * 0.8)))
     g.append('<ellipse cx="%s" cy="0" rx="%s" ry="%s" fill="#05030C" opacity="0.55" filter="url(#soft)"/>'
              % (f(X(-0.15)), f(S * 0.075), f(S * 0.19)))
     g.append('</g>')
