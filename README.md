@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ouroboros.svg" width="100%" alt="Уроборос — змея, пожирающая свой хвост">
+<img src="assets/packet-flow.svg" width="100%" alt="Пиксельные пакеты дробятся и проходят мимо DPI-инспекции">
 
 # dadramus
 
@@ -24,7 +24,7 @@
 | | |
 |:--|:--|
 | 🛠 | **Инструменты под Windows** — то, что обычно делают руками, делает программа |
-| 🌐 | **Обход блокировок** — zapret, DPI, локальные туннели без серверов и подписок |
+| 🌐 | **Обход блокировок** — zapret, DPI, фрагментация пакетов, локальные туннели без серверов и подписок |
 | 🧩 | **Автоматизация** — скрипты, которые забирают скучную работу себе |
 
 </div>
@@ -33,11 +33,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,cpp,c,py,js,ts,nodejs,react&theme=dark&perline=8" height="46" alt="C#, C++, C, Python, JavaScript, TypeScript, Node.js, React">
-<br><br>
-<img src="https://skillicons.dev/icons?i=powershell,bash,git,github,docker,linux,windows,nginx&theme=dark&perline=8" height="46" alt="PowerShell, Bash, Git, GitHub, Docker, Linux, Windows, Nginx">
-<br><br>
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,sqlite,postgres,figma&theme=dark&perline=8" height="46" alt="VS Code, Visual Studio, PyCharm, SQLite, PostgreSQL, Figma">
+<img src="https://skillicons.dev/icons?i=windows,powershell,git&theme=dark&perline=3" height="40" alt="Windows, PowerShell, Git">
 
 </div>
 
@@ -65,5 +61,5 @@
 <br>
 
 <div align="center">
-<sub>Уроборос наверху — не картинка, а SVG, который собирается кодом: <a href="tools/ouroboros.py"><code>tools/ouroboros.py</code></a></sub>
+<sub>Пакеты наверху — не картинка, а SVG, который собирается кодом: <a href="tools/packet_flow.py"><code>tools/packet_flow.py</code></a></sub>
 </div>

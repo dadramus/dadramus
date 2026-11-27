@@ -1,4 +1,4 @@
-name: build ouroboros
+name: build banner
 
 on:
   push:
@@ -22,15 +22,15 @@ jobs:
           python-version: '3.12'
 
       - name: Generate SVG
-        run: python tools/ouroboros.py
+        run: python tools/packet_flow.py
 
       - name: Commit if changed
         run: |
-          if [ -n "$(git status --porcelain assets/ouroboros.svg)" ]; then
+          if [ -n "$(git status --porcelain assets/packet-flow.svg)" ]; then
             git config user.name  "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/ouroboros.svg
-            git commit -m "пересобрать уробороса"
+            git add assets/packet-flow.svg
+            git commit -m "пересобрать баннер"
             git push
           else
             echo "без изменений"
