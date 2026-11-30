@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/packet-flow.svg" width="100%" alt="Пиксельные пакеты дробятся и проходят мимо DPI-инспекции">
+<img src="assets/banner.svg" width="100%" alt="Окно Zapret Studio: обход включён, YouTube, Discord и Telegram открываются">
 
 # dadramus
 
@@ -56,10 +56,4 @@
 [![Discord](https://img.shields.io/badge/Discord-написать-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/510426844236087306)
 [![Сайт](https://img.shields.io/badge/Сайт-zapret--studio-F59E0B?style=for-the-badge&logo=firefox&logoColor=white)](https://zapret-studio.web.app)
 
-</div>
-
-<br>
-
-<div align="center">
-<sub>Пакеты наверху — не картинка, а SVG, который собирается кодом: <a href="tools/packet_flow.py"><code>tools/packet_flow.py</code></a></sub>
 </div>
