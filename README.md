@@ -44,7 +44,6 @@
 ### Что уже сделано
 
 <a href="https://github.com/dadramus/ZapretStudio"><img src="https://img.shields.io/badge/Zapret%20Studio-оболочка%20для%20zapret-7C5CFF?style=for-the-badge&labelColor=12121A" alt="Zapret Studio"></a>
-<a href="https://github.com/dadramus/ZS-MOBILE"><img src="https://img.shields.io/badge/ZS--MOBILE-то%20же%20на%20Android-22C55E?style=for-the-badge&labelColor=12121A" alt="ZS-MOBILE"></a>
 
 </div>
 
